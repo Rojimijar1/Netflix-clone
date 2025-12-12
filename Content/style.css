@@ -1,0 +1,478 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(netflix.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.795);
+    background-blend-mode: darken;
+}
+.contain{
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-name h1{
+    color: #e50914;
+    font-family:  'Helvetica Neue', Helvetica, Arial, sans-serif;
+    padding-left: 200px;
+    font-size: 60px;
+    padding-top: 17px;
+}
+
+.sign-part{
+    padding-right: 200px;
+    padding-top: 17px;
+    
+}
+.sign-part button{
+    color: white;
+    padding: 10px;
+    margin:10px;
+    background-color: #e50914;
+    border-radius: 5px;
+    outline: none;
+    font-size: 20px;
+    font-weight: bold;
+    float:right;
+    padding-right: 25px;
+    padding-left: 25px;
+}
+.info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 140px;
+    line-height: 85px;
+}
+.info p{
+    color: white;
+    font-family: "poppins",arial;
+    font-size: 65px;
+    font-weight:800;
+}
+.set{
+padding-left: 700px;
+line-height: 60px;
+}
+
+.set p{
+    color: white;
+    font-size: 19px;
+    font-family: "poppins",arial;
+}
+
+.set2{
+padding-left: 535px;
+line-height: 50px;
+}
+
+.set2 p{
+    font-family: sans-serif;
+    color: white;
+    font-size: 20px;
+    /* font-family: Helvetica, sans-serif; */
+    letter-spacing: 1;
+    font-weight: lighter;
+}
+
+.get-started{
+    padding-left: 485px;
+line-height: 20px;
+
+}
+
+.get-started input{
+    padding: 24px;
+   padding-right:200px;
+   padding-left: 100px;
+   margin: 5px;
+   margin-top: 17px;
+   background-color: transparent;
+   border: 2px solid rgba(255, 255, 255, 0.712);
+   border-radius: 5px;
+   font-size: 20px;
+   color: white;
+   font-weight: bolder;
+   backdrop-filter: blur(2px);
+   outline: none;
+   padding-left: 10px;
+}
+
+.get-started input:hover{
+outline: 3px solid rgba(255, 255, 255, 0.712);
+border-radius: 5px;
+}
+ .get-started button{
+    color: white;
+    padding:18px;
+    margin:3px;
+    background-color: #e50914;
+    border-radius: 5px;
+    outline: none;
+    font-size: 30px;
+    text-align:left;
+    border: none;
+    padding-right: 50px;
+} 
+
+.get-started button:hover{
+opacity: 0.90;
+cursor: pointer;
+}
+
+.curve-divider{
+     width: 100%;
+    height: 10px;
+    background-color: white;
+   border-bottom-left-radius: 50% 100%;
+  border-bottom-right-radius: 50% 100%; 
+  width: 100vW;            
+  height: 7px;          
+  margin-top: 110px;
+  background-image: linear-gradient(to left, purple, rgb(241, 10, 10));
+}
+
+.close{
+    background-color: black;
+}
+.now{
+    margin-left: 100px;
+    color: white;
+    font-size:30px;
+}
+.container{
+    background-color: black;
+    width: 100%;
+    margin: auto;
+    padding: 50px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    position: relative;
+    padding: 180px;
+    padding-left: 50px;
+    border: 2px solid white ;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.288);
+    background-blend-mode: darken;
+    background-size: cover;
+    background-position: top;
+    flex-wrap: wrap;
+    flex-direction: row; 
+}
+
+.box:hover{
+    background-color: white;
+    background-position: center;
+    transform: scale(1.1);
+    transition: all 1s ease;
+    box-shadow: 0px 0px 10px white;
+
+}
+
+.box6{
+    padding: 20px;
+    padding-left: 5px;
+  background-color: rgb(48, 44, 44);
+  border: none;
+    color: white;
+    border-radius: 5px;
+    font-size: 27px;
+    padding-right: 15px;
+}
+
+.box6:hover{
+    background-color: rgb(97, 93, 93);
+}
+ .rank {
+  position:absolute;
+  bottom: 10px;     /* Move number slightly below */
+  left: 10px;        /* Move number to the left */
+  font-size: 80px;   /* BIG number */
+  font-weight: 900;
+  color: black;
+  text-shadow: 3px 3px 8px black;  /* Glow like Netflix */
+  -webkit-text-stroke: 2px white; /* Bold border */
+ 
+
+}
+
+@media(max-width:700px){
+    .container{
+        flex-direction: column;
+    }
+}
+
+.main-container{
+    background-color: black;
+    width: 100vw;
+}
+
+.text-3 h3{
+    color: white;
+    font-size: 30px;
+    font-family: serif;
+    font-weight:400;
+    margin: 41px;
+    margin-left: 200px;
+    
+}
+
+.container-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.boxes1{
+    height: 380px;
+    width: 310px;
+    border-radius:20px;
+    background-image: linear-gradient(to left, rgba(189, 15, 189, 0.24), rgba(16, 20, 151, 0.384));
+    color: white;
+    padding: 30px;
+}
+
+.boxes2{
+    height: 380px;
+    width: 310px;
+    border-radius:20px;
+    background-image: linear-gradient(to left, rgba(189, 15, 189, 0.24), rgba(16, 20, 151, 0.384));
+    color: white;
+    padding: 30px;
+}
+.boxes3{
+    height: 380px;
+    width: 310px;
+    border-radius:20px;
+    background-image: linear-gradient(to left, rgba(189, 15, 189, 0.24), rgba(16, 20, 151, 0.384));
+    color: white;
+    padding: 30px;
+}
+.boxes4{
+    height: 380px;
+    width: 310px;
+    border-radius:20px;
+    background-image: linear-gradient(to left, rgba(189, 15, 189, 0.24), rgba(16, 20, 151, 0.384));
+    color: white;
+    padding: 30px;
+}
+.first-1{
+    font-size: 30px;
+    font-family: sans-serif;
+    line-height: 60px;
+    color: white;
+}
+
+.first-2{
+    font-size: 30px;
+    font-family: sans-serif;
+    margin: 10px;
+    color: white;
+}
+.first-3{
+    font-size: 30px;
+    font-family: sans-serif;
+    line-height: 40px;
+    color: white;
+}
+
+.first-4{
+    font-size: 30px;
+    font-family: sans-serif;
+    line-height: 40px;
+    color: white;
+}
+.boxes1,.boxes2,.boxes3,.boxes4 p{
+    font-size: 23px;
+    font-family: sans-serif;
+    font-weight: 100;
+    color:#888;
+}
+
+i{
+    font-size: 65px;
+    color: rgba(216, 72, 235, 0.226);
+    float: right;
+    margin-top: 90px;
+    position: relative;
+}
+
+@media (max-width:700px){
+    .container-2{
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+}
+
+
+/**/
+.faq {
+  width: 75%;
+  margin: 20px auto;
+  color: white;
+  font-family: Arial;
+  margin-top: 90px;
+}
+
+details {
+  background: #333;
+  margin-bottom: 10px;
+  padding: 23px;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+}
+
+summary {
+  list-style: none;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+summary::marker {
+  display: none;
+}
+
+/* plus sign on the right side */
+summary::after {
+  content: "+";
+  float: right;
+  font-size: 50px;
+  transition: transform 0.3s;
+}
+
+/* rotate the + to make it an × when opened */
+details[open] summary::after {
+  transform: rotate(-45deg);
+}
+
+.get-started-2{
+    margin: 40px;
+    margin-left: 420px;
+    
+}
+.get-started-2 input{
+    padding: 24px;
+   padding-right:430px;
+   padding-left: 60px;
+   margin: 7px;
+   background-color: transparent;
+   border: 2px solid rgba(255, 255, 255, 0.712);
+   border-radius: 5px;
+   font-size: 20px;
+   color: white;
+   font-weight: bolder;
+   backdrop-filter: blur(2px);
+   outline: none;
+   padding-left: 10px;
+}
+
+
+.get-started-2 input:hover{
+outline: 3px solid rgba(255, 255, 255, 0.712);
+border-radius: 5px;
+}
+
+ .get-started-2 button{
+    color: white;
+    padding:18px;
+    margin:3px;
+    background-color: #e50914;
+    border-radius: 5px;
+    outline: none;
+    font-size: 30px;
+    text-align:left;
+    border: none;
+    padding-right: 50px;
+} 
+
+.get-started-2 button:hover{
+opacity: 0.90;
+cursor: pointer;
+}
+
+.qna{
+    margin-top: 100px;
+     margin: 60px;
+    margin-left: 143px;
+}
+
+.qna a{
+ color: white;
+    font-size: 25px;
+    font-weight: 400;
+    font-family: sans-serif;
+}
+
+.information{
+    display: flex;
+    justify-content: space-around;
+}
+
+.information ul li a{
+color: white;
+font-size:20px;
+line-height: 30px;
+font-family: sans-serif;
+font-weight: 200;
+}
+
+@media (max-width:700px){
+    .information{
+        flex-wrap: wrap;
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+.selection select{
+    outline: none;
+    height: 50px;
+    width: 1200px;
+    width: 170px;
+    margin: 80px;
+    margin-left: 140px;
+    border: 2px solid white;
+    border-radius: 3px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+
+}
+
+.selection select:focus{
+    border: 3px solid white;
+    border-radius: 3px;
+}
+
+@media (max-width:600px){
+    body{
+       flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+  h1,h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  p {
+    font-size: 1rem;
+  }
+}
