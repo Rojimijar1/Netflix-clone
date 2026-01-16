@@ -6,21 +6,22 @@ This project recreates the look and feel of Netflix’s homepage, including the 
 #Demo picture
 ![Screenshot](Content/Screenshotofnet.png)
 
+
 🚀 Features
 
-●🎨 Modern UI inspired by the official Netflix homepage
+●Modern UI inspired by the official Netflix homepage
 
-●📱 Fully responsive for mobile, tablet, and desktop
+● Fully responsive for mobile, tablet, and desktop
 
-●🔥 CSS Flexbox/Grid layouts
+●CSS Flexbox/Grid layouts
 
-●🎞️ Hero banner with background image
+●Hero banner with background image
 
-●🎛️ FAQ accordion
+● FAQ accordion
 
-●⚡ Fast and lightweight (no frameworks required)
+●Fast and lightweight (no frameworks required)
 
-●🌙 Clean and simple code structure
+● Clean and simple code structure
 
 
 
